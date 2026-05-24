@@ -4,8 +4,14 @@ git reset --hard 8e7dd24
 # Mostrar historial de commits
 git reflog
 
-# git reset hard funciona en ambas vías, tanto para adelante como ara atrás. 
+# git reset hard funciona en ambas vías, tanto para adelante como para atrás. 
 # Es importante tener conciencia de los hash que se hab realizado hasta el momento
 # También tener bien conciso los nombres de los commits
+
+# Git tags
+git tag clase_1 
+
+
+
 
 
