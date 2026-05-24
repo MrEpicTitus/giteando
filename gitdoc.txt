@@ -15,7 +15,9 @@ git tag # muestra los tags que se han producido
 # Git en multiples ficheros/archivos
 git add . 
 
+# Git branch + git switch
+git branch <branch_name>
+git switch <branch_name>
 
-
-
-
+# Eliminar archivo y pedir confimación
+rm -i hello_git.py
