@@ -21,3 +21,25 @@ git switch <branch_name>
 
 # Eliminar archivo y pedir confimación
 rm -i hello_git.py
+
+# Git merge
+git merge main/branch
+
+# Git stash:  hacer un commit de manera temporal que solo queda reflejado en tu sistema local y no afecta externos
+git stash
+git stash list
+git stash pop # recupera todo el work in progress que quedó pendiente
+git stash drop # Se deshace de todos lo cambios
+
+
+# Reintegración en Git
+git diff <branch> # también nos sirve para comparar cambios previos a un merge
+
+# Eliminación de una rama
+git branch -d <branch> # las ramas significas cosas temporales, no hay que apegarse a ellas
+git reflog : muestra el historial de commits en el proyecto
+
+
+
+
+
